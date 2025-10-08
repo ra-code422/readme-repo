@@ -15,7 +15,7 @@ __Objectifs :__ Comprendre comment créer un repo,y effectuer des changements, e
 * gh repo create: Elle permet de crée un repo
 * git clone <repository_url> : Elle permet Clonez localement
 * echo "Mon premier projet Git" > README.md : permet d'Ecrire  un texte et le rediriger dans le ficher README.md crée grace au signe >
-* echo "nom et numéro de Mac" >> README.md : permet de faire un ajout de texte grace à la commende >>
+* echo "nom et numéro de Mac" >> README.md : permet de faire un ajout de texte grace au signe  >>
 * git add README.md : permet de déplace des modifications du répertoire de travail 
 * git commit -m "description" : permet d'enregistrer des modifications 
 * git push -u origin main: permet de transfèrer les commits d'un dépôt local vers un dépôt distant.
