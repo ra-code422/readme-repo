@@ -48,6 +48,7 @@ __Objectifs :__ Apprendre à créer des branches, y effectuer des changements et
 * gh pr create : permet de faire une demande de  tirage c'est a dire demande pour que les changements soient fusionnés
 * gh pr merge <pr numero> : permet de fusionner la pull request
 ![capture](/image/exercice2.png)
+![capture](/image/exercice2suite.png)
 
 # Exercice N°3
 ## Gestion des conflits durant le merging
@@ -81,7 +82,9 @@ __Objectifs :__ Comprendre comment créer un repo,y effectuer des changements, e
 * git push -u origin main: permet de transfère les commits (changements enregistrés localement) d'un dépôt local vers un dépôt distant.
 * git checkout main: permet de basuler sur la branche main
 * git merge conflict-test: permet Fusionne la branche conflict-test dans ma branche actuelle (main)
-![capture](/image/exercice3.png) 
+![capture](/image/exercice3.png)
+![capture](/image/exercice3suite.png)
+![capture](/image/exercice3suit.png)
 
 
 
